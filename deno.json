@@ -1,0 +1,7 @@
+{
+  "imports": {
+    "@openai/openai": "jsr:@openai/openai@^7.2.0",
+    "iconv-lite": "npm:iconv-lite@^0.7.3",
+    "opencc-js": "npm:opencc-js@^1.4.2"
+  }
+}
